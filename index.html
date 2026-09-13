@@ -1,119 +1,180 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Teddy Mountain Support</title>
-  <meta name="description" content="Support and privacy information for Teddy Mountain.">
-  <style>
-    :root {
-      color-scheme: light;
-      --ink: #17243a;
-      --muted: #53627a;
-      --paper: #fff8df;
-      --card: #ffffff;
-      --sun: #ffd33f;
-      --sky: #8fd7ff;
-      --line: rgba(23, 36, 58, 0.14);
-    }
-
-    * {
-      box-sizing: border-box;
-    }
-
-    body {
-      margin: 0;
-      min-height: 100vh;
-      font-family: ui-rounded, "Avenir Next", "Trebuchet MS", system-ui, sans-serif;
-      color: var(--ink);
-      background:
-        radial-gradient(circle at 15% 12%, rgba(255, 211, 63, 0.55), transparent 24rem),
-        radial-gradient(circle at 85% 18%, rgba(143, 215, 255, 0.65), transparent 22rem),
-        linear-gradient(180deg, #e9f7ff 0%, var(--paper) 72%);
-    }
-
-    main {
-      width: min(920px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 44px 0;
-    }
-
-    .hero,
-    .card {
-      border: 2px solid var(--line);
-      background: rgba(255, 255, 255, 0.86);
-      border-radius: 34px;
-      box-shadow: 0 20px 50px rgba(23, 36, 58, 0.12);
-    }
-
-    .hero {
-      padding: clamp(28px, 6vw, 58px);
-      text-align: center;
-    }
-
-    h1 {
-      margin: 0;
-      font-size: clamp(42px, 10vw, 82px);
-      letter-spacing: 0.02em;
-      line-height: 0.95;
-    }
-
-    p {
-      color: var(--muted);
-      font-size: clamp(18px, 3vw, 22px);
-      line-height: 1.5;
-    }
-
-    .links {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-      gap: 18px;
-      margin-top: 26px;
-    }
-
-    a.button {
-      display: block;
-      padding: 20px;
-      border-radius: 24px;
-      color: var(--ink);
-      background: var(--sun);
-      font-size: 20px;
-      font-weight: 900;
-      text-decoration: none;
-      box-shadow: inset 0 -5px 0 rgba(0, 0, 0, 0.08);
-    }
-
-    a.button.secondary {
-      background: var(--sky);
-    }
-
-    .card {
-      margin-top: 24px;
-      padding: 24px;
-    }
-
-    footer {
-      margin-top: 22px;
-      color: var(--muted);
-      font-size: 14px;
-      text-align: center;
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <section class="hero">
-      <h1>Teddy Mountain</h1>
-      <p>Support and privacy information for Teddy Mountain, a playful app for children and families.</p>
-      <div class="links">
-        <a class="button" href="support.html">Support</a>
-        <a class="button secondary" href="privacy.html">Privacy Policy</a>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teddy Mountain — Little games. Big imagination.</title>
+    <meta
+      name="description"
+      content="A playful world of mini-games, music and make-your-own characters for children and families. Meet Teddy Mountain, find help and read our privacy policy."
+    />
+    <meta name="theme-color" content="#fff9ec" />
+    <link
+      rel="canonical"
+      href="https://falsalama.github.io/TeddyMountain-Support/"
+    />
+    <link rel="icon" href="assets/ted.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="index.html" aria-label="Teddy Mountain home"
+        ><img
+          src="assets/logo.webp"
+          width="600"
+          height="340"
+          alt="Teddy Mountain"
+      /></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html" aria-current="page">Explore</a
+        ><a href="support.html">Support</a><a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+    <main id="main">
+      <section class="hero wrap" aria-labelledby="hero-title">
+        <div class="hero-copy">
+          <p class="eyebrow">
+            <span class="spark" aria-hidden="true">✳</span> Welcome to Teddy
+            Mountain
+          </p>
+          <h1 id="hero-title">
+            Little games.<br />Big <span class="highlight">imagination.</span>
+          </h1>
+          <p class="intro">
+            A happy little world to play in. Try mini-games, make some music,
+            and bring your very own characters along for the adventure.
+          </p>
+          <a
+            class="button button-dark"
+            href="https://apps.apple.com/gb/app/teddy-mountain/id6760923488"
+            >Find us on the App Store <span aria-hidden="true">↗</span></a
+          >
+          <p class="hero-note">Made for curious kids &amp; playful families.</p>
+        </div>
+        <div
+          class="character-scene"
+          aria-label="Ted the bear and Pom Pom the bunny, ready for an adventure"
+          role="img"
+        >
+          <span class="scene-sun" aria-hidden="true"></span
+          ><span class="scene-cloud cloud-one" aria-hidden="true"></span
+          ><span class="scene-cloud cloud-two" aria-hidden="true"></span>
+          <span class="mountain mountain-back" aria-hidden="true"></span
+          ><span class="mountain mountain-front" aria-hidden="true"></span>
+          <span class="scene-star star-one" aria-hidden="true">✦</span
+          ><span class="scene-star star-two" aria-hidden="true">✧</span>
+          <img
+            class="scene-ted"
+            src="assets/ted.webp"
+            width="640"
+            height="640"
+            alt=""
+            fetchpriority="high"
+          />
+          <img
+            class="scene-pompom"
+            src="assets/pompom.webp"
+            width="577"
+            height="640"
+            alt=""
+            fetchpriority="high"
+          />
+          <span class="scene-label" aria-hidden="true"
+            >Small paws. Big adventures.</span
+          >
+        </div>
+      </section>
+      <div class="play-strip" aria-hidden="true">
+        <div class="wrap">
+          <span>Play a little</span><span>✳</span><span>Make a little</span
+          ><span>✳</span><span>Imagine a lot</span><span>✳</span>
+        </div>
       </div>
-    </section>
-    <section class="card">
-      <p>For help, questions, or privacy requests, email <strong>dannygriffin@yahoo.com</strong>.</p>
-    </section>
-    <footer>Last updated 26 June 2026</footer>
-  </main>
-</body>
+      <section class="discover wrap" aria-labelledby="discover-title">
+        <div class="section-heading">
+          <p class="eyebrow">A mountain of possibilities</p>
+          <h2 id="discover-title">
+            Come for the games.<br />Stay for the silly.
+          </h2>
+        </div>
+        <div class="feature-grid">
+          <article class="feature-card card-blue">
+            <span class="card-number">01 / PLAY</span>
+            <div class="mini-art arcade-art" aria-hidden="true">
+              <span>✦</span><span>+</span><span>●</span>
+            </div>
+            <h3>A little friendly fun</h3>
+            <p>
+              Jump into mini-games like Teddy Drop and Whack-a-Bob. Little
+              challenges, plenty of personality.
+            </p>
+          </article>
+          <article class="feature-card card-pink">
+            <span class="card-number">02 / MAKE</span>
+            <div class="mini-art music-art" aria-hidden="true">
+              <span></span><span></span><span></span><span></span><span></span
+              ><span></span>
+            </div>
+            <h3>Find your happy noise</h3>
+            <p>
+              Play with sounds and make your own musical combinations with the
+              sample sequencer.
+            </p>
+          </article>
+          <article class="feature-card card-yellow">
+            <span class="card-number">03 / IMAGINE</span>
+            <div class="mini-art pet-art" aria-hidden="true">
+              <img
+                src="assets/pompom.webp"
+                width="577"
+                height="640"
+                alt=""
+                loading="lazy"
+              /><span>+ you!</span>
+            </div>
+            <h3>Your pet. Your world.</h3>
+            <p>
+              Turn a picture or drawing into a pet friend. Add a little sound
+              and make the mountain feel like yours.
+            </p>
+          </article>
+        </div>
+      </section>
+      <section class="family-panel wrap" aria-labelledby="family-title">
+        <div>
+          <p class="eyebrow">For the grown-ups</p>
+          <h2 id="family-title">A little help.<br />A little peace of mind.</h2>
+          <p>
+            Need a hand with a pet picture, sound or saved progress? The useful
+            bits are right here.
+          </p>
+        </div>
+        <div class="route-links">
+          <a href="support.html"
+            ><span
+              ><strong>Let’s sort it out</strong
+              ><small>Tips, common questions &amp; contact</small></span
+            ><span aria-hidden="true">↗</span></a
+          ><a href="privacy.html"
+            ><span
+              ><strong>Privacy, in plain English</strong
+              ><small>What stays on your device &amp; why</small></span
+            ><span aria-hidden="true">↗</span></a
+          >
+        </div>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <p>
+        A little world with a lot of heart.<br /><strong>Teddy Mountain</strong>
+      </p>
+      <nav aria-label="Footer navigation">
+        <a href="support.html">Get help</a
+        ><a href="privacy.html">Privacy policy</a
+        ><a href="mailto:dannygriffin@yahoo.com">Contact</a>
+      </nav>
+      <a class="back-top" href="#main">Back to top ↑</a>
+    </footer>
+  </body>
 </html>

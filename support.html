@@ -1,109 +1,165 @@
 <!doctype html>
 <html lang="en">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Teddy Mountain Support</title>
-  <meta name="description" content="Support information for Teddy Mountain.">
-  <style>
-    body {
-      margin: 0;
-      font-family: ui-rounded, "Avenir Next", "Trebuchet MS", system-ui, sans-serif;
-      color: #17243a;
-      background:
-        radial-gradient(circle at 15% 12%, rgba(255, 211, 63, 0.46), transparent 24rem),
-        radial-gradient(circle at 85% 18%, rgba(143, 215, 255, 0.58), transparent 22rem),
-        linear-gradient(180deg, #e9f7ff, #fff8df);
-    }
-
-    main {
-      width: min(860px, calc(100% - 32px));
-      margin: 0 auto;
-      padding: 36px 0 52px;
-    }
-
-    article {
-      padding: clamp(24px, 5vw, 48px);
-      border: 2px solid rgba(23, 36, 58, 0.14);
-      border-radius: 32px;
-      background: rgba(255, 255, 255, 0.90);
-      box-shadow: 0 20px 50px rgba(23, 36, 58, 0.12);
-    }
-
-    h1 {
-      margin-top: 0;
-      font-size: clamp(38px, 8vw, 64px);
-      line-height: 1;
-    }
-
-    h2 {
-      margin-top: 30px;
-      font-size: 24px;
-    }
-
-    p,
-    li {
-      color: #53627a;
-      font-size: 18px;
-      line-height: 1.58;
-    }
-
-    a {
-      color: #174ea6;
-      font-weight: 800;
-    }
-
-    .back {
-      display: inline-block;
-      margin-bottom: 18px;
-      text-decoration: none;
-    }
-
-    .contact {
-      display: inline-block;
-      padding: 16px 20px;
-      border-radius: 18px;
-      color: #17243a;
-      background: #ffd33f;
-      text-decoration: none;
-      box-shadow: inset 0 -4px 0 rgba(0, 0, 0, 0.08);
-    }
-  </style>
-</head>
-<body>
-  <main>
-    <a class="back" href="index.html">Back to Teddy Mountain</a>
-    <article>
-      <h1>Teddy Mountain Support</h1>
-      <p>Need help with Teddy Mountain? This page is for parents, guardians, and players.</p>
-
-      <h2>Contact</h2>
-      <p><a class="contact" href="mailto:dannygriffin@yahoo.com">Email Support</a></p>
-      <p>Please include the device you are using, what happened, and a screenshot if it helps explain the issue.</p>
-
-      <h2>Add Your Own Pet</h2>
-      <p>Teddy Mountain lets you add a pet friend in the mountain gallery.</p>
-      <p>For best results, copy a sticker-style picture or cutout first, then open the gallery and use Add Your Own Pet.</p>
-      <p>You can also record a short sound for your pet. Pet pictures and sounds stay on your device.</p>
-
-      <h2>Sound Help</h2>
-      <p>If sounds do not play:</p>
-      <ul>
-        <li>Check that silent mode is off.</li>
-        <li>Turn up the device volume.</li>
-        <li>Close and reopen the app.</li>
-      </ul>
-
-      <h2>Saved Progress</h2>
-      <p>Teddy Mountain saves coins, scores, unlocked areas, and custom pets on your device.</p>
-      <p>If you delete the app, this local progress may be removed.</p>
-
-      <h2>Privacy</h2>
-      <p>Read the <a href="privacy.html">Teddy Mountain Privacy Policy</a>.</p>
-
-      <h2>Response Time</h2>
-      <p>Support messages are usually reviewed as soon as possible.</p>
-    </article>
-  </main>
-</body>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Teddy Mountain Support — A little helping paw</title>
+    <meta
+      name="description"
+      content="Get help with Teddy Mountain: adding your own pet, fixing sound, saved progress and contacting support."
+    />
+    <meta name="theme-color" content="#fff9ec" />
+    <link
+      rel="canonical"
+      href="https://falsalama.github.io/TeddyMountain-Support/support.html"
+    />
+    <link rel="icon" href="assets/ted.png" type="image/png" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#main">Skip to content</a>
+    <header class="site-header wrap">
+      <a class="brand" href="index.html" aria-label="Teddy Mountain home"
+        ><img
+          src="assets/logo.webp"
+          width="600"
+          height="340"
+          alt="Teddy Mountain"
+      /></a>
+      <nav aria-label="Main navigation">
+        <a href="index.html">Explore</a
+        ><a href="support.html" aria-current="page">Support</a
+        ><a href="privacy.html">Privacy</a>
+      </nav>
+    </header>
+    <main id="main" class="wrap">
+      <section class="page-hero support-hero" aria-labelledby="support-title">
+        <div>
+          <p class="eyebrow">Teddy Mountain support</p>
+          <h1 id="support-title">
+            A little<br /><span class="highlight">helping paw.</span>
+          </h1>
+          <p class="intro">
+            A few handy answers to get you back to the fun. For parents,
+            guardians and players.
+          </p>
+          <a class="text-link" href="#common-questions"
+            >Find a quick answer <span aria-hidden="true">↓</span></a
+          >
+        </div>
+        <div class="helper-illustration" aria-hidden="true">
+          <span class="speech-bubble">We’ve got you.</span
+          ><img src="assets/ted.webp" width="640" height="640" alt="" /><span
+            class="helper-star"
+            >✳</span
+          >
+        </div>
+      </section>
+      <div class="support-layout">
+        <section
+          class="help-section"
+          id="common-questions"
+          aria-labelledby="help-title"
+        >
+          <p class="eyebrow">Good to know</p>
+          <h2 id="help-title">Back to the fun.</h2>
+          <details open>
+            <summary>How do I add my own pet?</summary>
+            <div class="answer">
+              <p>
+                Teddy Mountain lets you add a pet friend in the mountain
+                gallery.
+              </p>
+              <ol>
+                <li>Copy a sticker-style picture or cutout.</li>
+                <li>Open the gallery in Teddy Mountain.</li>
+                <li>Choose <strong>Add Your Own Pet</strong>.</li>
+              </ol>
+              <p>
+                You can also record a short sound for your pet. Pet pictures and
+                sounds stay on your device.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Why can’t I hear any sound?</summary>
+            <div class="answer">
+              <p>Try these quick checks:</p>
+              <ol>
+                <li>Make sure your device is not in silent mode.</li>
+                <li>Turn up your device volume.</li>
+                <li>Close and reopen the app.</li>
+              </ol>
+              <p>
+                Still quiet?
+                <a href="mailto:dannygriffin@yahoo.com">Email support</a> and
+                tell us which device you’re using.
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>Where is my progress saved?</summary>
+            <div class="answer">
+              <p>
+                Teddy Mountain saves coins, scores, unlocked areas, and custom
+                pets on your device.
+              </p>
+              <p>
+                <strong
+                  >If you delete the app, this local progress may be
+                  removed.</strong
+                >
+              </p>
+            </div>
+          </details>
+          <details>
+            <summary>What about privacy?</summary>
+            <div class="answer">
+              <p>
+                Read our <a href="privacy.html">privacy policy</a> for
+                information about pictures, recordings, permissions and saved
+                progress.
+              </p>
+            </div>
+          </details>
+        </section>
+        <aside class="contact-card" aria-labelledby="contact-title">
+          <span class="postmark" aria-hidden="true">HELLO<br />✳</span>
+          <p class="eyebrow">A real person, a little help</p>
+          <h2 id="contact-title">Still stuck?<br />Say hello.</h2>
+          <p>
+            Please include the device you are using, what happened, and a
+            screenshot if it helps explain the issue.
+          </p>
+          <a class="button button-dark" href="mailto:dannygriffin@yahoo.com"
+            >Email support <span aria-hidden="true">↗</span></a
+          ><a class="email-address" href="mailto:dannygriffin@yahoo.com"
+            >dannygriffin@yahoo.com</a
+          >
+          <p class="small-print">
+            Support messages are usually reviewed as soon as possible.
+          </p>
+        </aside>
+      </div>
+      <section class="bottom-note" aria-label="Get the app">
+        <span aria-hidden="true">✳</span>
+        <p>
+          Looking for the app?
+          <a href="https://apps.apple.com/gb/app/teddy-mountain/id6760923488"
+            >Visit Teddy Mountain on the App Store ↗</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer wrap">
+      <p>
+        A little world with a lot of heart.<br /><strong>Teddy Mountain</strong>
+      </p>
+      <nav aria-label="Footer navigation">
+        <a href="index.html">Explore</a><a href="privacy.html">Privacy policy</a
+        ><a href="mailto:dannygriffin@yahoo.com">Contact</a>
+      </nav>
+      <a class="back-top" href="#main">Back to top ↑</a>
+    </footer>
+  </body>
 </html>
