@@ -1,40 +1,45 @@
 # Teddy Mountain website
 
-Public home, support and privacy pages for Teddy Mountain.
+Official public website for the Teddy Mountain iPhone app. GitHub Pages serves the root of `main` at https://falsalama.github.io/TeddyMountain-Support/.
+
+No build step, framework, executable JavaScript, analytics bundle or third-party font service is required.
+
+## Pages and local checks
+
+- `index.html`: game-led homepage and App Store download.
+- `games.html`: released games and clearly labelled development previews.
+- `create-a-character.html`: picture, sticker and sound guide.
+- `parents.html`: compatibility, pricing, privacy and developer answers.
+- `support.html` and `privacy.html`: permanent App Store support links. Keep these paths.
+- `404.html`: helpful missing-page response, excluded from indexing.
+
+Run `python3 scripts/check-site.py` for content, metadata, internal-link, image, structured-data and sitemap checks. Preview locally with `python3 -m http.server 8080 --bind 127.0.0.1`.
+
+The layout has mobile and desktop rules, native keyboard-operable disclosure controls, visible focus styles, a skip link and reduced-motion support. Browser and device usability still need manual review; static checks do not measure rendering or Core Web Vitals.
 
 ## Publishing
 
-GitHub Pages publishes the root of `main` to:
+Review the intended diff, run the checks, push to `main`, and verify the GitHub Pages deployment reached the pushed revision. Fetch the public pages, sitemap and assets to confirm they are live. A source push alone is not deployment evidence.
 
-https://falsalama.github.io/TeddyMountain-Support/
+## Search and answer-engine content
 
-There is no build step, framework, JavaScript bundle or third-party font service.
-Push changes to `main`, then check the GitHub Pages deployment before assuming
-they are live.
+Every public page has its own title, description and canonical URL. JSON-LD identifies the app, its actual App Store record, developer and website. Breadcrumbs mirror the visible navigation; parent FAQ markup mirrors the visible answers. There are no invented ratings, reviews or awards.
 
-Keep `support.html` and `privacy.html` at their existing paths: these are public
-support and privacy links used by the app's App Store listing.
-
-## Local preview
-
-From this directory:
-
-```sh
-python3 -m http.server 8080 --bind 127.0.0.1
-```
-
-Open http://127.0.0.1:8080/ and check all three pages at phone, tablet and desktop
-widths. Support answers use native HTML disclosure controls and work without
-JavaScript. Check keyboard navigation, image loading, contact links and privacy
-section links after changes.
+- `sitemap.xml` lists the six public canonical pages. Update `lastmod` when a page's substantive content changes, not on every unrelated edit.
+- Submit https://falsalama.github.io/TeddyMountain-Support/sitemap.xml through an owner-verified Google Search Console URL-prefix property and Bing Webmaster Tools when those accounts are available. Publication alone does not establish submission or indexing.
+- `llms.txt` is an optional supplementary factual summary, not a search or AI ranking mechanism. Keep it aligned with visible content.
+- A robots file inside this project subdirectory cannot control crawlers. Robots directives belong at `https://falsalama.github.io/robots.txt`, outside this repository. No blocking root directive was found during the 13 September 2026 audit.
+- Do not add fabricated schema ratings to pursue app rich results. Valid structured data does not guarantee a search feature, ranking, AI citation or recommendation.
 
 ## Content and artwork
 
-- `styles.css` is shared by all pages.
-- Ted, Pom Pom and the logo come from the Teddy Mountain app's own asset catalog.
-  WebP versions reduce transfer size; the small PNG is the favicon.
-- The redesign preserves the privacy policy wording dated 26 June 2026.
-  Its substantive promises must be checked against the app whenever data handling
-  changes; changing the page design does not update the policy date.
-- Contact: `dannygriffin@yahoo.com`.
+The site uses Teddy Mountain's actual app artwork, with WebP versions and lazy loading below the fold. No new imitation characters or stock gameplay screenshots are used.
+
+App details were checked against Apple's UK listing on 13 September 2026: version 1.0, free download, designed for iPhone, iOS 17.6 or later. Keep release claims, schema, the parent answers and `llms.txt` in sync when the App Store version changes. Rabbit Rally, Attic Crawl, Skateboard Street, Cabbage Patch and Slime Slap are development previews until released. Do not infer availability from local app code.
+
+Age ratings and purchase prices should be checked in the user's local App Store. The public site does not claim a numerical age rating or a fixed optional purchase price.
+
+The substantive privacy policy dated 26 June 2026 was preserved. Check it against app behavior whenever data handling changes; a visual redesign does not change the policy date.
+
+- Contact: dannygriffin@yahoo.com
 - App Store: https://apps.apple.com/gb/app/teddy-mountain/id6760923488

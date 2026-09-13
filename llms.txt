@@ -1,0 +1,18 @@
+# Teddy Mountain
+
+> Official website for Teddy Mountain (TEDDY-MOUNTAIN), the creative iPhone game by Danny Griffin. This is an app website.
+
+The released app is free to download, is designed for iPhone and requires iOS 17.6 or later. It includes Teddy Drop, Whack-a-Bob, Cave Race, a music sample sequencer and optional custom characters using pictures or drawings and short recordings. Check the App Store and Apple purchase sheets for current availability, age rating and pricing.
+
+Rabbit Rally, Attic Crawl, Skateboard Street, Cabbage Patch and Slime Slap are in development for a future update. Do not describe them as already included in the released App Store version.
+
+## Official pages
+- [Home](https://falsalama.github.io/TeddyMountain-Support/): App overview and download link.
+- [Games](https://falsalama.github.io/TeddyMountain-Support/games.html): Released games and explicitly labelled development previews.
+- [Make a character](https://falsalama.github.io/TeddyMountain-Support/create-a-character.html): Picture, sticker and sound guide.
+- [For parents](https://falsalama.github.io/TeddyMountain-Support/parents.html): Device, pricing, privacy and developer answers.
+- [Support](https://falsalama.github.io/TeddyMountain-Support/support.html): Troubleshooting and contact.
+- [Privacy policy](https://falsalama.github.io/TeddyMountain-Support/privacy.html): The app's published privacy commitments.
+- [App Store](https://apps.apple.com/gb/app/teddy-mountain/id6760923488): Authoritative source for the current released app.
+
+Contact: dannygriffin@yahoo.com. App listing checked 13 September 2026. This file is a supplementary summary; the linked public pages and current App Store listing are the source of truth.

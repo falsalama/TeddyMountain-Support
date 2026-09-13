@@ -1290,3 +1290,142 @@ details[open] summary::after {
     display: none;
   }
 }
+
+/* Game-led content, using the app's own artwork. */
+.site-header nav { flex-wrap: wrap; justify-content: flex-end; }
+.site-header nav a { font-size: 14px; padding: 12px 15px; min-height: 44px; }
+.hero-note { font-size: 14px; }
+.hero-secondary { display: inline-block; margin-top: 20px; padding-block: 8px; font-weight: 800; }
+.play-strip .wrap { flex-wrap: wrap; gap: 14px 40px; }
+.breadcrumbs { display: flex; flex-wrap: wrap; gap: 10px; padding-top: 28px; color: var(--muted); font-size: 13px; }
+.breadcrumbs a { padding-block: 4px; }
+.breadcrumbs span { align-self: center; }
+.play-grid { display: grid; grid-template-columns: repeat(3,minmax(0,1fr)); gap: 24px; }
+.play-card { border: 2px solid var(--ink); border-radius: 18px 25px 19px 23px; padding: 26px; box-shadow: 4px 5px 0 var(--ink); scroll-margin-top: 35px; }
+.play-card h2, .play-card h3 { font-size: 25px; margin: 15px 0 13px; }
+.play-card p { font-size: 16px; line-height: 1.65; }
+.play-card .text-link { font-size: 14px; }
+.game-art { display: flex; align-items: center; justify-content: center; min-height: 160px; padding: 10px; }
+.game-art img { max-height: 145px; width: 100%; object-fit: contain; transition: transform .18s ease; }
+.game-art:hover img { transform: rotate(-3deg) scale(1.03); }
+.make-panel { display: grid; grid-template-columns: 1fr 1.1fr; gap: 65px; align-items: center; margin-block: 80px; }
+.make-panel h2 { margin-bottom: 24px; }
+.make-panel .small-print { margin-top: 15px; }
+.doodle-stage { position: relative; min-width: 0; height: 410px; border: 2px solid var(--ink); border-radius: 24px 16px 25px 18px; background: repeating-linear-gradient(0deg,transparent 0 31px,#d9d5c0 32px 33px), #fffdf1; transform: rotate(-2deg); box-shadow: 6px 6px 0 var(--pink); isolation: isolate; }
+.doodle-bunny { width: 44%; position: absolute; bottom: 12%; left: 8%; transform: rotate(-7deg); }
+.doodle-gremlin { width: 37%; position: absolute; bottom: 9%; right: 7%; transform: rotate(8deg); }
+.doodle-note { position: absolute; top: 35px; left: 30px; padding: 12px 20px; background: var(--yellow); border: 2px solid var(--ink); transform: rotate(-5deg); font-family: 'Chalkboard SE', 'Trebuchet MS', sans-serif; font-size: 20px; font-weight: 900; line-height: 1.2; box-shadow: 2px 3px 0 var(--ink); }
+.noise-panel { display: grid; grid-template-columns: 1.5fr 1fr; align-items: center; gap: 50px; border-block: 1px solid var(--line); padding-block: 50px; margin-block: 60px; }
+.noise-panel h2 { margin-bottom: 22px; }
+.dj-art { width: min(100%,300px); justify-self: center; }
+.answers-panel { padding-block: 45px; }
+.faq-list { max-width: 880px; }
+.faq-list details { border-bottom: 1.5px solid var(--line); }
+.faq-list summary { list-style: none; cursor: pointer; position: relative; font-size: 20px; font-weight: 800; padding: 24px 40px 24px 0; line-height: 1.35; }
+.faq-list summary::-webkit-details-marker { display: none; }
+.faq-list summary::after { content: '+'; position: absolute; right: 5px; top: 23px; font-size: 24px; line-height: 1; }
+.faq-list details[open] summary::after { content: '−'; }
+.faq-list .answer { padding: 0 35px 8px 0; color: var(--muted); }
+.answer-links { display: flex; flex-wrap: wrap; gap: 10px 28px; margin-top: 25px; }
+.answer-links a { padding-block: 8px; font-size: 15px; font-weight: 800; }
+.next-note { margin-block: 55px 80px; padding: 35px 40px; background: var(--blue); display: grid; grid-template-columns: 1fr 170px; align-items: center; gap: 35px; border: 2px solid var(--ink); border-radius: 20px; }
+.next-note h2 { font-size: 32px; margin-bottom: 16px; }
+.next-note .eyebrow { margin-bottom: 10px; }
+.next-art { width: 160px; }
+.creator { font-size: 13px; color: var(--muted); }
+.site-footer nav { flex-wrap: wrap; }
+.editorial-hero { padding-block: 55px 65px; max-width: 1180px; }
+.editorial-hero h1 { max-width: 960px; }
+.editorial-hero .intro { max-width: 670px; }
+.game-detail-section { padding-bottom: 25px; }
+.future-section { padding-block: 45px; }
+.future-heading { display: grid; grid-template-columns: 1.6fr 1fr; align-items: center; gap: 50px; }
+.future-art { max-width: 280px; justify-self: center; transform: rotate(3deg); }
+.future-list { display: grid; grid-template-columns: 1fr 1fr; gap: 0 40px; margin-block: 30px; }
+.future-list > div { border-top: 1px solid var(--line); padding: 22px 0; }
+.future-list dt { font-size: 22px; font-weight: 850; margin-bottom: 10px; }
+.future-list dd { margin: 0; font-size: 17px; line-height: 1.65; color: var(--muted); }
+.guide-hero { margin-block: 55px 70px; grid-template-columns: 1.4fr 1fr; gap: 40px; }
+.guide-hero h1 { font-size: clamp(40px,4.4vw,63px); }
+.guide-hero .highlight { white-space: normal; }
+.guide-hero .doodle-stage { height: 380px; }
+.guide-layout { display: grid; grid-template-columns: 1.6fr 1fr; gap: 70px; padding-bottom: 30px; }
+.make-steps { list-style: none; padding: 0; counter-reset: making; margin-top: 35px; }
+.make-steps li { counter-increment: making; padding: 0 0 28px 60px; position: relative; }
+.make-steps li::before { content: counter(making); position: absolute; left: 0; top: -3px; width: 38px; height: 38px; display: grid; place-items: center; border: 2px solid var(--ink); background: var(--yellow); border-radius: 10px 13px 8px 11px; font-size: 21px; font-weight: 850; transform: rotate(-3deg); }
+.make-steps h3 { font-size: 25px; margin-bottom: 12px; line-height: 1.2; }
+.tip-card { background: var(--pink); padding: 32px; border: 2px solid var(--ink); border-radius: 22px; align-self: start; position: sticky; top: 25px; }
+.tip-card h2 { font-size: 36px; margin-bottom: 25px; }
+.tip-card a { font-weight: 800; }
+.facts-panel { display: grid; grid-template-columns: repeat(4,minmax(0,1fr)); border-block: 2px solid var(--ink); padding-block: 26px; gap: 28px; }
+.facts-panel span { display: block; font-size: 12px; color: var(--muted); text-transform: uppercase; letter-spacing: .07em; margin-bottom: 9px; }
+.facts-panel strong { font-size: 18px; }
+.parent-answers { padding-block: 60px; }
+.parent-answers h2 { margin-bottom: 22px; }
+.parent-answers .small-print { max-width: 760px; margin-top: 26px; }
+.creator-panel { display: grid; grid-template-columns: 200px 1fr; gap: 50px; align-items: center; padding-block: 25px 60px; }
+.creator-panel h2 { margin-bottom: 25px; }
+.creator-panel p { max-width: 690px; }
+.creator-ted { max-width: 180px; }
+.small-print { color: var(--muted); font-size: 14px; line-height: 1.6; }
+@media(max-width:900px) {
+ .play-grid { gap: 18px; }
+ .play-card { padding: 20px; }
+ .game-art { min-height: 130px; padding: 3px; }
+ .make-panel,.guide-layout { gap: 35px; }
+ .doodle-stage { height: 345px; }
+ .guide-hero { grid-template-columns: 1.2fr 1fr; }
+ .guide-hero .doodle-stage { height: 320px; }
+ .facts-panel { grid-template-columns: 1fr 1fr; }
+}
+@media(max-width:760px) {
+ .site-header { flex-direction: column; align-items: flex-start; }
+ .site-header .brand { width: 125px; }
+ .site-header nav { width: 100%; justify-content: space-between; gap: 4px; }
+ .site-header nav a { font-size: 13px; padding: 12px 10px; min-height: 44px; }
+ .play-grid { grid-template-columns: 1fr; gap: 24px; }
+ .play-card { padding: 25px; }
+ .game-art { min-height: 140px; }
+ .game-art img { max-height: 145px; max-width: 240px; }
+ .make-panel,.noise-panel,.guide-layout,.guide-hero { grid-template-columns: 1fr; gap: 30px; margin-block: 48px; }
+ .make-panel .doodle-stage { order: 2; height: 340px; max-width: 450px; width: 100%; justify-self: center; }
+ .make-panel h2 { font-size: 36px; }
+ .doodle-note { font-size: 18px; }
+ .noise-panel { padding-block: 35px; }
+ .dj-art { width: 230px; }
+ .answers-panel { padding-block: 15px; }
+ .faq-list summary { font-size: 18px; padding-block: 21px; }
+ .faq-list summary::after { top: 21px; }
+ .next-note { margin-block: 40px 55px; padding: 25px; grid-template-columns: 1fr; gap: 22px; }
+ .next-art { width: 150px; justify-self: center; }
+ .next-note h2 { font-size: 30px; }
+ .editorial-hero { padding-block: 40px; }
+ .editorial-hero h1 { font-size: clamp(39px,8.5vw,60px); }
+ .future-heading { grid-template-columns: 1fr; gap: 15px; }
+ .future-art { width: 200px; }
+ .future-list { grid-template-columns: 1fr; }
+ .guide-hero h1 { font-size: 39px; }
+ .guide-layout { margin-block: 40px; }
+ .tip-card { position: static; }
+ .facts-panel { gap: 22px 15px; }
+ .facts-panel strong { font-size: 16px; }
+ .parent-answers { padding-block: 40px; }
+ .creator-panel { grid-template-columns: 1fr; gap: 25px; }
+ .creator-panel > div:first-child { order: 2; }
+ .creator-ted { width: 130px; }
+ .make-steps li { padding-left: 53px; }
+ .make-steps h3 { font-size: 23px; }
+ .site-footer nav { flex-direction: row; gap: 12px 20px; }
+ .site-footer nav a { min-height: 32px; }
+}
+@media(prefers-reduced-motion:reduce) {
+ .game-art:hover img { transform: none; }
+ *,*::before,*::after { animation: none !important; scroll-behavior: auto !important; }
+}
+
+/* Keep small-screen labels legible and text enlargement free to wrap. */
+.eyebrow, .hero .eyebrow { font-size: .75rem; }
+.site-header nav a { font-size: .875rem; }
+.hero > *, .make-panel > *, .guide-layout > *, .future-heading > * { min-width: 0; }
+h1, h2, h3 { overflow-wrap: break-word; }
+.highlight { white-space: normal; }
