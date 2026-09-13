@@ -26,7 +26,7 @@ Review the intended diff, run the checks, push to `main`, and verify the GitHub 
 Every public page has its own title, description and canonical URL. JSON-LD identifies the app, its actual App Store record, developer and website. Breadcrumbs mirror the visible navigation; parent FAQ markup mirrors the visible answers. There are no invented ratings, reviews or awards.
 
 - `sitemap.xml` lists the six public canonical pages. Update `lastmod` when a page's substantive content changes, not on every unrelated edit.
-- Submit https://falsalama.github.io/TeddyMountain-Support/sitemap.xml through an owner-verified Google Search Console URL-prefix property and Bing Webmaster Tools when those accounts are available. Publication alone does not establish submission or indexing.
+- Submit https://falsalama.github.io/TeddyMountain-Support/sitemap.xml through the Google Search Console URL-prefix property for this exact website and Bing Webmaster Tools. Preserve the homepage Google verification meta tag after verification. Publication alone does not establish submission or indexing.
 - `llms.txt` is an optional supplementary factual summary, not a search or AI ranking mechanism. Keep it aligned with visible content.
 - A robots file inside this project subdirectory cannot control crawlers. Robots directives belong at `https://falsalama.github.io/robots.txt`, outside this repository. No blocking root directive was found during the 13 September 2026 audit.
 - Do not add fabricated schema ratings to pursue app rich results. Valid structured data does not guarantee a search feature, ranking, AI citation or recommendation.
