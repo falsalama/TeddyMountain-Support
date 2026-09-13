@@ -31,6 +31,18 @@ Every public page has its own title, description and canonical URL. JSON-LD iden
 - A robots file inside this project subdirectory cannot control crawlers. Robots directives belong at `https://falsalama.github.io/robots.txt`, outside this repository. No blocking root directive was found during the 13 September 2026 audit.
 - Do not add fabricated schema ratings to pursue app rich results. Valid structured data does not guarantee a search feature, ranking, AI citation or recommendation.
 
+## Notify participating search engines
+
+The text verification file is intentionally served publicly inside this website's path. It proves control of this project directory for IndexNow; it grants no access to hosting or the GitHub account. Preserve it when publishing.
+
+After changed pages are live, notify IndexNow by naming only those pages:
+
+```sh
+python3 scripts/submit-indexnow.py index.html games.html
+```
+
+The script verifies the published key first and accepts only canonical URLs from this site's sitemap. HTTP 200 confirms receipt; HTTP 202 confirms receipt with key verification pending. Neither response establishes crawling, indexing or ranking. IndexNow notifications are shared by participating search engines and do not replace Google Search Console. Protocol: https://www.indexnow.org/documentation.
+
 ## Content and artwork
 
 The site uses Teddy Mountain's actual app artwork, with WebP versions and lazy loading below the fold. No new imitation characters or stock gameplay screenshots are used.
